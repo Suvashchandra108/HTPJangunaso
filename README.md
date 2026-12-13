@@ -4,6 +4,17 @@ A mobile-first web app (PWA) where anyone in Nepal can report a public-interest
 issue to HTP Khabar in Nepali, English or Maithili, and where the newsroom
 screens, verifies, assigns and publishes those reports.
 
+**[▶ Live demo](https://suvashchandra108.github.io/HTPJangunaso/)** (sample data, nothing is sent anywhere)
+
+| | |
+|---|---|
+| **Problem** | Citizens have no simple, safe way to tell a local newsroom about a broken road, water outage or corruption, and newsrooms have no queue to verify those tips |
+| **Users** | Citizens on low-end phones (often in Nepali or Maithili) and newsroom staff |
+| **Product choices** | Plain everyday words, anonymous reporting, one-tap emergency calls, WhatsApp hand-off, exact location and phone never made public |
+| **Tech stack** | React 18 · TypeScript · Vite · React Router · Leaflet maps · i18next · PWA · GitHub Actions → GitHub Pages |
+| **Quality** | 38 end-to-end checks (Playwright), type-checked build in CI |
+| **My role** | Product scope and phases, UX, front end, deployment |
+
 **Status: Phase 3 demo, round 2.** All screens work, but data is stored only in the
 browser that uses it (sample data included). Phase 4 connects the Supabase
 backend so reports reach the newsroom from any phone.
